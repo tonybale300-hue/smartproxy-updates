@@ -1,0 +1,29 @@
+{
+  "policy": {
+    "common": {
+      "airport_priority": [
+        "悦通",
+        "网际快车"
+      ],
+      "confirm_failures": 3,
+      "cooldown": 1800,
+      "daily_quality_limit": 2,
+      "emergency_limit": 2,
+      "emergency_spacing": 120,
+      "emergency_window": 900,
+      "high_seconds": 300,
+      "history_ip_interval": 960,
+      "history_latency_margin": 25,
+      "interval": 60,
+      "min_improvement": 25,
+      "quarantine": 600,
+      "retry_max": 1800,
+      "retry_start": 300,
+      "taiwan_pattern": "(?:[台臺][湾灣北中南東东]|高雄|新竹|基隆|桃園|桃园|taiwan|taipei|kaohsiung|🇹🇼|(?:^|[^A-Za-z0-9])TW(?:$|[^A-Za-z]))",
+      "threshold": 300
+    },
+    "schema": 1,
+    "version": 3
+  },
+  "signature": "dfzpyrDcu9ZeAvO6m/FddBG6xhEmdOSHVwGlACAUmC3bid2INyYDTfmx9ins8NkhN9XOlnHdquZQXAyBEf4RBQ=="
+}

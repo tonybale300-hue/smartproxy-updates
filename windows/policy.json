@@ -12,7 +12,7 @@
       "emergency_spacing": 120,
       "emergency_window": 900,
       "high_seconds": 300,
-      "history_ip_interval": 900,
+      "history_ip_interval": 960,
       "history_latency_margin": 25,
       "interval": 60,
       "min_improvement": 25,
@@ -23,7 +23,7 @@
       "threshold": 300
     },
     "schema": 1,
-    "version": 2
+    "version": 3
   },
-  "signature": "ezpAB9awVZSmlKvbXBtnmJxmt4srBi8Q9c62E0GYdMxlM92A7ZyqgN/937NDzvXGB/G0KvCg71TaJWO6VLnWCw=="
+  "signature": "dfzpyrDcu9ZeAvO6m/FddBG6xhEmdOSHVwGlACAUmC3bid2INyYDTfmx9ins8NkhN9XOlnHdquZQXAyBEf4RBQ=="
 }
